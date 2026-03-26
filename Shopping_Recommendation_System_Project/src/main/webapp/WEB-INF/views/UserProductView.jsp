@@ -68,7 +68,7 @@ body{
 
     <!-- HEADER -->
     <div class="header d-flex justify-content-between align-items-center">
-        <h4><i class="fa fa-box"></i> Browse Products</h4>
+        <h4><i class="fa fa-box"></i> pkSmartMarket</h4>
 
         <!-- Search (optional future use) -->
         <input type="text" class="form-control w-25"

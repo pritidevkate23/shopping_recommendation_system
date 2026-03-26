@@ -20,6 +20,7 @@ import org.techhub.config.WebAppInitializer;
 import org.techhub.model.CategoryModel;
 import org.techhub.services.CategoryService;
 import org.techhub.services.ProductService;
+import org.techhub.services.TransactionService;
 import org.techhub.services.UserService;
 import org.springframework.ui.Model;
 
@@ -37,6 +38,15 @@ public class Homecontroller {
 	
 	@Autowired
 	UserService userService;
+	
+	@Autowired
+    private TransactionService service;
+	
+	@GetMapping("/transactions")
+    public String viewTransactions(Model model) {
+        model.addAttribute("transactions", service.getAllTransactions());
+        return "transactions";
+    }
 	
     @RequestMapping("/")
     public String homePage() {
@@ -115,6 +125,35 @@ public class Homecontroller {
     	return "Zelectronic";
     }
     
+    @GetMapping("/book")
+	 public String viewBooks()
+	 {
+		 return "ZBook";
+	 }
+    
+    @GetMapping("/beauty")
+	 public String getBeautyProducts()
+	 {
+		 return "ZBeauty";
+	 }
+    
+    @GetMapping("/DressProduct")
+    public String Dreass()
+    {
+    	return "ZDress";
+    }
+    
+    @GetMapping("/Bags")
+    public String Bags()
+    {
+    	return "Zbags";
+    }
+    
+    @GetMapping("/footware")
+    public String Footware()
+    {
+    	return "Zfootware";
+    }
     @GetMapping("/newCategory")
     public String newCategory() {
         return "AddCategory";

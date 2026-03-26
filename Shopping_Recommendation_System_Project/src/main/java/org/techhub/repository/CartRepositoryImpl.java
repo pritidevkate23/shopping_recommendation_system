@@ -12,39 +12,59 @@ import org.techhub.model.Cart;
 public class CartRepositoryImpl implements CartRepository {
 
     @Autowired
-    JdbcTemplate jdbcTemplate;
+    private JdbcTemplate jdbcTemplate;
 
-    // ✅ Add to Cart
     @Override
-    public void addToCart(int pid) {
+    public void addToCart(int pid, int qty) {
 
-        String check = "SELECT COUNT(*) FROM cart WHERE pid=?";
-        int count = jdbcTemplate.queryForObject(check, Integer.class, pid);
+        int count = jdbcTemplate.queryForObject(
+            "select count(*) from cart where pid = ?",
+            Integer.class, pid
+        );
 
         if (count > 0) {
-            // Update quantity
             jdbcTemplate.update(
-                "UPDATE cart SET quantity = quantity + 1 WHERE pid=?", pid);
+                "update cart set quantity = quantity + ? where pid = ?",
+                qty, pid
+            );
         } else {
-            // Insert new
-            String insert = "INSERT INTO cart(pid,pname,price,quantity) " +
-                            "SELECT pid,pname,price,1 FROM products WHERE pid=?";
-            jdbcTemplate.update(insert, pid);
+            jdbcTemplate.update(
+                "insert into cart(pid, pname, price, quantity) " +
+                "select pid, pname, price, ? from products where pid = ?",
+                qty, pid
+            );
         }
     }
 
-    // ✅ Get Cart Items
     @Override
     public List<Cart> getCartItems() {
 
-        return jdbcTemplate.query("SELECT * FROM cart", (rs, rowNum) -> {
-            Cart c = new Cart();
-            c.setCartId(rs.getInt("cartId"));
-            c.setPid(rs.getInt("pid"));
-            c.setPname(rs.getString("pname"));
-            c.setPrice(rs.getDouble("price"));
-            c.setQuantity(rs.getInt("quantity"));
-            return c;
-        });
+        return jdbcTemplate.query(
+            "select cartid, pid, pname, price, quantity from cart",
+            (rs, i) -> {
+                Cart c = new Cart();
+                c.setCartId(rs.getInt("cartid"));
+                c.setPid(rs.getInt("pid"));
+                c.setPname(rs.getString("pname"));
+                c.setPrice(rs.getDouble("price"));
+                c.setQuantity(rs.getInt("quantity"));
+                return c;
+            }
+        );
     }
+    
+    @Override
+    public int clearCart(int uid) {
+
+        String sql = "DELETE FROM cart WHERE uid = ?";
+        return jdbcTemplate.update(sql, uid);
+    }
+    
+    @Override
+    public void removeItem(int pid, int uid) {
+
+        String sql = "DELETE FROM cart WHERE pid = ? AND uid = ?";
+        jdbcTemplate.update(sql, pid, uid);
+    }
+    
 }

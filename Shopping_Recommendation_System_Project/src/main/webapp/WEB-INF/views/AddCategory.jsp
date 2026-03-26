@@ -20,7 +20,7 @@ body{
 }
 
 .main-card{
-    margin-top:140px;
+    margin-top:90px;
 }
 
 .card{
@@ -51,10 +51,34 @@ body{
     font-weight:600;
 }
 
+.footer {
+    margin-top: 120px;
+    padding: 15px;
+    text-align: center;
+    background: #212529;
+    color: white;
+}
+
 </style>
 
 </head>
 <body>
+
+<!-- 🔷 Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand fw-bold" href="#">
+        <i class="fa-solid fa-cart-shopping"></i> pkSmartMarket
+    </a>
+
+    <div class="ms-auto">
+        <a href="${pageContext.request.contextPath}/UserViewProducts" class="btn btn-outline-light btn-sm me-2">
+            <i class="fa-solid fa-store"></i> Products
+        </a>
+        <a href="${pageContext.request.contextPath}/viewCart" class="btn btn-outline-light btn-sm">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+        </a>
+    </div>
+</nav>
 
 <div class="container main-card">
 
@@ -103,6 +127,10 @@ body{
 
 </div>
 
+</div>
+
+<div class="footer">
+    © 2026 pkSmartMarket | Secure Shopping Experience
 </div>
 
 </body>

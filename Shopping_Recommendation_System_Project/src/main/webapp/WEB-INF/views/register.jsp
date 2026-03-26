@@ -54,7 +54,7 @@ body {
 
             <!-- Header -->
             <div class="text-center mb-3">
-                <i class="fa fa-user-plus fa-3x text-primary"></i>
+                
                 <h3 class="mt-2">Create Account</h3>
                 <p class="text-muted">Sign up to get started</p>
             </div>

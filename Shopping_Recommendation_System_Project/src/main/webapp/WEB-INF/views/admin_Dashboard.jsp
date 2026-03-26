@@ -166,11 +166,11 @@ data-bs-dismiss="offcanvas"></button>
 
 <div class="collapse ps-3" id="orderMenu">
 
-<a class="sidebar-link" href="viewOrders">
+<a class="sidebar-link" href="myOrders">
 <i class="fa fa-list"></i> View Orders
 </a>
 
-<a class="sidebar-link" href="orderStatus">
+<a class="sidebar-link" href="orderDetails">
 <i class="fa fa-truck"></i> Order Status
 </a>
 
@@ -186,7 +186,7 @@ data-bs-dismiss="offcanvas"></button>
 
 <div class="collapse ps-3" id="transactionMenu">
 
-<a class="sidebar-link" href="viewTransactions">
+<a class="sidebar-link" href="transactions">
 <i class="fa fa-list"></i> View Transactions
 </a>
 
@@ -195,7 +195,7 @@ data-bs-dismiss="offcanvas"></button>
 
 <!-- Transaction History -->
 
-<a class="sidebar-link" href="history">
+<a class="sidebar-link" href="transactions">
 <i class="fa fa-clock-rotate-left"></i> Transaction History
 </a>
 
@@ -225,35 +225,35 @@ data-bs-dismiss="offcanvas"></button>
 <div class="col-md-3">
 <div class="dashboard-card users">
 <h5>Total Users</h5>
-<h2>0</h2>
+<h2>4</h2>
 </div>
 </div>
 
 <div class="col-md-3">
 <div class="dashboard-card orders">
 <h5>Total Orders</h5>
-<h2>000</h2>
+<h2>5</h2>
 </div>
 </div>
 
 <div class="col-md-3">
 <div class="dashboard-card revenue">
 <h5>Total Revenue</h5>
-<h2>₹00,000</h2>
+<h2>₹50,000</h2>
 </div>
 </div>
 
 <div class="col-md-3">
 <div class="dashboard-card products">
 <h5>Total Products</h5>
-<h2>20</h2>
+<h2>50</h2>
 </div>
 </div>
 
 </div>
 
 
-<!-- 🔹 Recent Orders Table 
+<!-- 🔹 Recent Orders Table -->
 
 <div class="table-section">
 
@@ -300,7 +300,7 @@ data-bs-dismiss="offcanvas"></button>
 </div>
 
 </div>
--->
+
 
 <!-- Bootstrap JS -->
 

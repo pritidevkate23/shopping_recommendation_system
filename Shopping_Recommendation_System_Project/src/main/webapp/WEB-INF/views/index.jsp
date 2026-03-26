@@ -96,7 +96,7 @@ margin-top:40px;
 
 <a class="navbar-brand" href="design">
 <i class="fa-solid fa-cart-shopping"></i>
-Smart Shopping
+pkSmartMarket
 </a>
 
 <button class="navbar-toggler" data-bs-toggle="collapse"
@@ -138,34 +138,45 @@ data-bs-target="#menu">
 
 <div class="col text-center">
     <a href="electronicProduct" class="text-decoration-none">
-        <i class="bi bi-cpu fs-1 text-primary"></i>
+         <i class="bi bi-cpu fs-1 text-primary"></i>
         <p class="mt-2 fw-semibold text-dark">Electronics</p>
     </a>
 </div>
 
-<div class="col">
-<i class="bi bi-book fs-1 text-success"></i>
-<p class="mt-2 fw-semibold">Book</p>
+<div class="col text-center">
+    <a href="book" class="text-decoration-none">
+        <i class="bi bi-book fs-1 text-success"></i>
+        <p class="mt-2 fw-semibold text-dark">Book</p>
+    </a>
 </div>
 
-<div class="col">
-<i class="bi bi-bag fs-1 text-danger"></i>
-<p class="mt-2 fw-semibold">Clothing</p>
+<div class="col text-center">
+    <a href="DressProduct" class="text-decoration-none">
+        <i class="bi bi-bag fs-1 text-danger"></i>
+        <p class="mt-2 fw-semibold text-dark">Clothing</p>
+    </a>
 </div>
 
-<div class="col">
-<i class="bi bi-shop fs-1 text-warning"></i>
-<p class="mt-2 fw-semibold">Footwear</p>
+<div class="col text-center">
+    <a href="footware" class="text-decoration-none">
+        <i class="bi bi-shop fs-1 text-warning"></i>
+        <p class="mt-2 fw-semibold text-dark">Footwear</p>
+    </a>
 </div>
 
-<div class="col">
-<i class="bi bi-handbag fs-1 text-info"></i>
-<p class="mt-2 fw-semibold">Bags</p>
+
+<div class="col text-center">
+    <a href="Bags" class="text-decoration-none">
+        <i class="bi bi-handbag fs-1 text-info"></i>
+        <p class="mt-2 fw-semibold text-dark">Bags</p>
+    </a>
 </div>
 
-<div class="col">
-<i class="bi bi-stars fs-1 text-secondary"></i>
-<p class="mt-2 fw-semibold">Beauty</p>
+<div class="col text-center">
+    <a href="beauty" class="text-decoration-none">
+        <i class="bi bi-stars fs-1 text-secondary"></i>
+        <p class="mt-2 fw-semibold text-dark">Beauty</p>
+    </a>
 </div>
 
 </div>

@@ -25,4 +25,9 @@ public class UserServiceImpl implements UserService {
         user.setPassword(passwordEncoder.encode(user.getPassword())); // 🔐 encrypt
         repo.save(user);
     }
+    
+    @Override
+    public User login(String email, String password) {
+        return repo.login(email, password);
+    }
 }

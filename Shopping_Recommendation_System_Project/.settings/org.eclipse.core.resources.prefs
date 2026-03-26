@@ -1,3 +1,6 @@
 eclipse.preferences.version=1
+encoding//src/main/webapp/WEB-INF/views/ProductDetail.jsp=UTF-8
 encoding//src/main/webapp/WEB-INF/views/ProductView.jsp=UTF-8
 encoding//src/main/webapp/WEB-INF/views/UserProductView.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/ZDress.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/viewCategory.jsp=UTF-8

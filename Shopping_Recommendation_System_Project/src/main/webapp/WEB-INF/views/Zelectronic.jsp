@@ -263,7 +263,7 @@ font-size:13px;
 <!-- Earphone -->
 <div class="col-lg-3 col-md-4 col-sm-6">
 <div class="card">
-<img src="images/earphone.jpg" class="product-img">
+<img src="images/Laptop.jpg" class="product-img">
 <div class="card-body">
 
 <span class="badge bg-dark mb-2">Earphone</span>
@@ -287,7 +287,7 @@ font-size:13px;
 <!-- Fan -->
 <div class="col-lg-3 col-md-4 col-sm-6">
 <div class="card">
-<img src="images/fan.jpg" class="product-img">
+<img src="images/tv.jpg" class="product-img">
 <div class="card-body">
 
 <span class="badge bg-primary mb-2">Fan</span>
@@ -311,7 +311,7 @@ font-size:13px;
 <!-- AC -->
 <div class="col-lg-3 col-md-4 col-sm-6">
 <div class="card">
-<img src="images/ac.jpg" class="product-img">
+<img src="images/tablet.jpg" class="product-img">
 <div class="card-body">
 
 <span class="badge bg-success mb-2">AC</span>
@@ -335,7 +335,7 @@ font-size:13px;
 <!-- Washing Machine -->
 <div class="col-lg-3 col-md-4 col-sm-6">
 <div class="card">
-<img src="images/washingmachine.jpg" class="product-img">
+<img src="images/phones.jpg" class="product-img">
 <div class="card-body">
 
 <span class="badge bg-warning text-dark mb-2">Washing Machine</span>

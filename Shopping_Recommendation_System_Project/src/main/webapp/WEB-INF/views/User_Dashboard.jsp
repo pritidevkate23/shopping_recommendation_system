@@ -161,14 +161,14 @@ data-bs-dismiss="offcanvas"></button>
 <div class="col-md-3">
 <div class="dashboard-card cart">
 <h5>Cart Items</h5>
-<h2>2</h2>
+<h2>4</h2>
 </div>
 </div>
 
 <div class="col-md-3">
 <div class="dashboard-card wishlist">
 <h5>Wishlist</h5>
-<h2>4</h2>
+<h2>0</h2>
 </div>
 </div>
 

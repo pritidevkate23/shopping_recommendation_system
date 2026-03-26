@@ -12,15 +12,23 @@ import org.techhub.repository.CartRepository;
 public class CartServiceImpl implements CartService {
 
     @Autowired
-    CartRepository cartRepository;
+    CartRepository repo;
 
-    @Override
-    public void addProductToCart(int pid) {
-        cartRepository.addToCart(pid);
+    public void addProductToCart(int pid, int qty) {
+        repo.addToCart(pid, qty);
+    }
+
+    public List<Cart> viewCart() {
+        return repo.getCartItems();
     }
 
     @Override
-    public List<Cart> viewCart() {
-        return cartRepository.getCartItems();
+    public int clearCart(int uid) {
+        return repo.clearCart(uid);
+    }
+    
+    @Override
+    public void removeItem(int pid, int uid) {
+        repo.removeItem(pid, uid);
     }
 }

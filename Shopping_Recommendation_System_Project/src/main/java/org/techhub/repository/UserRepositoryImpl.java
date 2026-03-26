@@ -2,6 +2,8 @@ package org.techhub.repository;
 
 import java.sql.*;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 import org.techhub.model.User;
 
@@ -52,7 +54,7 @@ public class UserRepositoryImpl implements UserRepository {
 	                "root", "root");
 
 	            PreparedStatement ps = con.prepareStatement(
-	                "INSERT INTO users(name,email,password,role) VALUES(?,?,?,?)");
+	                "insert into users(name,email,password,role) VALUES(?,?,?,?)");
 
 	            ps.setString(1, user.getName());
 	            ps.setString(2, user.getEmail());
@@ -66,4 +68,25 @@ public class UserRepositoryImpl implements UserRepository {
 	        }
 	    }
 	
+	@Autowired
+    private JdbcTemplate jdbcTemplate;
+
+
+	@Override
+    public User login(String email, String password) {
+        String sql = "SELECT * FROM users WHERE email=? AND password=?";
+        try {
+            return jdbcTemplate.queryForObject(sql, new Object[]{email, password}, (rs, rowNum) -> {
+                User user = new User();
+                user.setUid(rs.getInt("uid"));      // ✅ make sure uid is fetched
+                user.setName(rs.getString("name"));
+                user.setEmail(rs.getString("email"));
+                user.setRole(rs.getString("role"));
+                user.setPassword(rs.getString("password")); // optional if not needed
+                return user;
+            });
+        } catch (Exception e) {
+            return null; // login failed
+        }
+    }
 }

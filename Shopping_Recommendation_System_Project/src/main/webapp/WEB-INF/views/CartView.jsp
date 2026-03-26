@@ -45,11 +45,34 @@
             padding:50px;
             color:#6c757d;
         }
+        
+        .footer {
+    margin-top: 40px;
+    padding: 15px;
+    text-align: center;
+    background: #212529;
+    color: white;
+}
     </style>
 
 </head>
 
 <body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand fw-bold" href="#">
+        <i class="fa-solid fa-cart-shopping"></i> pkSmartMarket
+    </a>
+
+    <div class="ms-auto">
+        <a href="${pageContext.request.contextPath}/UserViewProducts" class="btn btn-outline-light btn-sm me-2">
+            <i class="fa-solid fa-store"></i> Products
+        </a>
+        <a href="${pageContext.request.contextPath}/viewCart" class="btn btn-outline-light btn-sm">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+        </a>
+    </div>
+</nav>
 
 <div class="container mt-5">
 
@@ -117,11 +140,10 @@
             </div>
 
             <!-- CHECKOUT BUTTON -->
-            <div class="text-end mt-3">
-                <a href="#" class="btn btn-success">
-                    <i class="fa fa-credit-card"></i> Proceed to Checkout
-                </a>
-            </div>
+            <a href="${pageContext.request.contextPath}/addOrder"
+   class="btn btn-success">
+   Proceed to Checkout
+</a>
 
         </c:if>
 
@@ -129,5 +151,8 @@
 
 </div>
 
+<div class="footer">
+    © 2026 pkSmartMarket | Secure Shopping Experience
+</div>
 </body>
 </html>
